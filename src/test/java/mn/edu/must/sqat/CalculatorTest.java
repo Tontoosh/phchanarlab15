@@ -52,4 +52,10 @@ class CalculatorTest {
     void divideByZeroThrows() {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(10, 0));
     }
+
+    @ParameterizedTest
+    @CsvSource({"1, 8, 12.5", "10, 0, 0.0", "-1, 8, -12.5", "2147483647, 2147483647, 100.0"})
+    void percentOfUsesFloatingPoint(int a, int b, double expected) {
+        assertEquals(expected, calc.percentOf(a, b));
+    }
 }
