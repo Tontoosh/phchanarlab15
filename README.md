@@ -7,17 +7,17 @@
 ## Ажлын орчин
 
 ```text
-openjdk version "25.0.5.0.3" 2026-10-24
-OpenJDK Runtime Environment (build 25.0.5.0.3)
-OpenJDK 64-Bit Server VM (build 25.0.5.0.3, mixed mode, sharing)
-Apache Maven 3.10.0 (c43a36b8d67be7e0805a411bc0898af1a51f5472)
-Maven home: /usr/share/java/maven
-Java version: 25.0.5.0.3, vendor: Arch Linux, runtime: /usr/lib/jvm/java-25-openjdk
-Default locale: en, platform encoding: UTF-8, time zone: Asia/Ulaanbaatar
-OS name: "linux", version: "7.2.14-arch1-1", arch: "amd64", family: "unix"
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+Apache Maven 3.9.15 (98b2cdbfdb5f1ac8781f537ea9acccaed7922349)
+Maven home: /usr/share/apache-maven-3.9.15
+Java version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /usr/lib/jvm/temurin-17-jdk-amd64
+Default locale: en, platform encoding: UTF-8
+OS name: "linux", version: "7.0.0-1024-azure", arch: "amd64", family: "unix"
 ```
 
-Төслийг Java 17-д зориулж хөрвүүлнэ. Actions-ийн `build` ажил Temurin 17 дээр `mvn -B verify` ажиллуулахаар тохирсон. Локал хувилбаруудыг [versions.txt](results/versions.txt)-д хадгалсан.
+Төслийг Java 17-д зориулж хөрвүүлнэ. Actions-ийн `build` ажил Temurin 17 дээр `mvn -B verify` ажиллуулахаар тохирсон. Хэмжилт хийсэн runner-ийн хувилбаруудыг [versions.txt](results/versions.txt)-д хадгалсан.
 
 ## Тооны машины өөрчлөлт
 
@@ -37,9 +37,20 @@ OS name: "linux", version: "7.2.14-arch1-1", arch: "amd64", family: "unix"
 | Салаа, commit | Өөрчлөлт | Ажиглагдсан үр дүн |
 |---|---|---|
 | `main`, `b5caba5` | Анхны add, subtract | [4 тест тэнцсэн](results/local-start.txt) |
-| `feature/percent`, `01fe149` | `Percent_Of`, хаалтгүй if, зайгүй оператор | MethodName, NeedBraces, WhitespaceAround дүрэмд харш код. [verify лог](results/pr2-1-checkstyle.txt)-т Checkstyle plugin татах үед Maven зогссон тул зөрчлийн тоо хэмжигдээгүй. |
+| `feature/percent`, `01fe149` | `Percent_Of`, хаалтгүй if, зайгүй оператор | [Checkstyle лог](results/pr2-1-checkstyle.txt) MethodName, NeedBraces, WhitespaceAround зөрчлүүдийг илрүүлсэн. |
 | `feature/percent`, `4eae82f` | Нэр, хаалт, операторын зайг зассан. Хувийн тест хараахан байхгүй. | 13 тест тэнцсэн ч [JaCoCo босго дээр унасан](results/pr2-2-coverage.txt). |
 | `feature/percent`, `427d03f` | Бутархай хувь, тэг хуваарь, сөрөг утга, их тооны тест нэмсэн. | [17 тест тэнцэж, хамралтын шалгалт давсан](results/pr2-3-green.txt). |
+
+Checkstyle-ийн гаралт:
+
+```text
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:32:19: Name 'Percent_Of' must match pattern '^[a-z][a-zA-Z0-9]*$'. [MethodName]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:33:9: 'if' construct must use '{}'s. [NeedBraces]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:17: '*' is not followed by whitespace. [WhitespaceAround]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:17: '*' is not preceded with whitespace. [WhitespaceAround]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:23: '/' is not followed by whitespace. [WhitespaceAround]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:23: '/' is not preceded with whitespace. [WhitespaceAround]
+```
 
 Хамралтын алдааны яг мөр:
 
@@ -47,11 +58,13 @@ OS name: "linux", version: "7.2.14-arch1-1", arch: "amd64", family: "unix"
 [WARNING] Rule violated for bundle lab15-review-ci: lines covered ratio is 0.70, but expected minimum is 0.80
 ```
 
-Ердийн build-д Maven `validate` үед Checkstyle-ийг ажиллуулна. Энэ үе шатанд алдаа гарвал `test` үеийн Surefire болон `verify` үеийн JaCoCo шалгалтад хүрэхгүй. Локал кэшэд Checkstyle 3.3.1 байхгүй учраас дээрх JUnit, JaCoCo хэмжилтүүдийг доорх тусдаа командаар авсан.
+Ердийн build-д Maven `validate` үед Checkstyle-ийг ажиллуулна. Энэ үе шатанд алдаа гарвал `test` үеийн Surefire болон `verify` үеийн JaCoCo шалгалтад хүрэхгүй.
 
 ## GitHub дахь төлөв
 
-Эхний `b5caba5` commit-ийг GitHub-ийн `main` салаанд push хийсэн. `main`-ийн хамгаалалтын зорилтот тохиргоо нь PR шаардах, ганцаарчилсан хувилбарт 0 approval, заавал амжилттай `build`, шинэчлэгдсэн branch шаардах, force push хориглох, bypass жагсаалтыг хоосон байлгах юм. Хамгаалалт, шууд push-ийн татгалзал, хүний inline review, merged PR, Actions-ийн үр дүн баталгаажаагүй. Хоёр feature салаа болон тайлангийн `docs/report` салаа локал түүхэнд тусдаа хадгалагдсан.
+GitHub-ийн идэвхтэй main ruleset нь PR, шинэчлэгдсэн салаа болон амжилттай build шаардана. Force push хориотой. [Шууд push-ийн татгалзал](results/direct-push-rejected.txt).
+
+Код main-д өмнө нь орсон. Дараах салааны merged PR болон түүний checks түүхийг баталгаажуулж чадаагүй: feature/multiply-divide, feature/percent.
 
 ## Дүгнэлт
 
@@ -66,16 +79,4 @@ OS name: "linux", version: "7.2.14-arch1-1", arch: "amd64", family: "unix"
 mvn -B clean verify
 ```
 
-Локал кэшээр зөвхөн хөрвүүлэлт, JUnit, JaCoCo-г ажиллуулсан команд:
-
-```bash
-mvn -o -B \
-  org.jacoco:jacoco-maven-plugin:0.8.12:prepare-agent \
-  org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile \
-  org.apache.maven.plugins:maven-compiler-plugin:3.16.0:testCompile \
-  org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test \
-  org.jacoco:jacoco-maven-plugin:0.8.12:report \
-  org.jacoco:jacoco-maven-plugin:0.8.12:check@coverage-check
-```
-
-Шинэ clone дээрх [бүрэн build-ийн лог](results/clean-clone-verify.txt) Checkstyle plugin татаж чадаагүйг, [локал тестийн лог](results/clean-clone-local.txt) JUnit болон JaCoCo-ийн үр дүнг харуулна.
+[Java 17 дээр шинэ clone-д ажиллуулсан бүрэн шалгалтын лог](results/clean-clone-verify.txt).

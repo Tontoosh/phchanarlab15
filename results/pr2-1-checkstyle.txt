@@ -4,20 +4,35 @@
 [INFO] Building lab15-review-ci 1.0
 [INFO]   from pom.xml
 [INFO] --------------------------------[ jar ]---------------------------------
-[INFO] Loaded 24518 auto-discovered prefixes for remote repository central (prefixes-central.txt)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ lab15-review-ci ---
+[INFO] 
+[INFO] --- checkstyle:3.3.1:check (checkstyle-check) @ lab15-review-ci ---
+[INFO] Starting audit...
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:32:19: Name 'Percent_Of' must match pattern '^[a-z][a-zA-Z0-9]*$'. [MethodName]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:33:9: 'if' construct must use '{}'s. [NeedBraces]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:17: '*' is not followed by whitespace. [WhitespaceAround]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:17: '*' is not preceded with whitespace. [WhitespaceAround]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:23: '/' is not followed by whitespace. [WhitespaceAround]
+[ERROR] /tmp/tmp.7KUhvYvtU8/src/main/java/mn/edu/must/sqat/Calculator.java:34:23: '/' is not preceded with whitespace. [WhitespaceAround]
+Audit done.
+[INFO] There are 6 errors reported by Checkstyle 9.3 with checkstyle.xml ruleset.
+[ERROR] src/main/java/mn/edu/must/sqat/Calculator.java:[32,19] (naming) MethodName: Name 'Percent_Of' must match pattern '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src/main/java/mn/edu/must/sqat/Calculator.java:[33,9] (blocks) NeedBraces: 'if' construct must use '{}'s.
+[ERROR] src/main/java/mn/edu/must/sqat/Calculator.java:[34,17] (whitespace) WhitespaceAround: '*' is not followed by whitespace.
+[ERROR] src/main/java/mn/edu/must/sqat/Calculator.java:[34,17] (whitespace) WhitespaceAround: '*' is not preceded with whitespace.
+[ERROR] src/main/java/mn/edu/must/sqat/Calculator.java:[34,23] (whitespace) WhitespaceAround: '/' is not followed by whitespace.
+[ERROR] src/main/java/mn/edu/must/sqat/Calculator.java:[34,23] (whitespace) WhitespaceAround: '/' is not preceded with whitespace.
 [INFO] ------------------------------------------------------------------------
-[ERROR] BUILD FAILURE
+[INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.307 s
-[INFO] Finished at: 2026-12-20T20:36:46+08:00
+[INFO] Total time:  1.058 s
+[INFO] Finished at: 2026-12-20T05:06:48Z
 [INFO] ------------------------------------------------------------------------
-[ERROR] Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved:
-[ERROR] 	The following artifacts could not be resolved: org.apache.maven.plugins:maven-checkstyle-plugin:pom:3.3.1 (absent): Could not transfer artifact org.apache.maven.plugins:maven-checkstyle-plugin:pom:3.3.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org: Temporary failure in name resolution
-[ERROR] -> [Help 1]
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (checkstyle-check) on project lab15-review-ci: You have 6 Checkstyle violations. -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
 [ERROR] 
 [ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginResolutionException
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
