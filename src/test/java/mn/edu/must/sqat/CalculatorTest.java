@@ -43,7 +43,7 @@ class CalculatorTest {
     }
 
     @ParameterizedTest
-    @CsvSource({"10, 2, 5", "-7, 2, -3"})
+    @CsvSource({"10, 2, 5", "-7, 2, -3", "7, -2, -3", "-7, -2, 3", "0, 2, 0"})
     void divideTruncatesTowardZero(int a, int b, int expected) {
         assertEquals(expected, calc.divide(a, b));
     }

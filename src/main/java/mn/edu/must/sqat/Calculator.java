@@ -1,9 +1,6 @@
 package mn.edu.must.sqat;
 
-/**
- * Лаб 15 — Энгийн тооны машин.
-
- */
+/** Лаб 15 — Энгийн тооны машин. */
 public final class Calculator {
 
     /** Хоёр тооны нийлбэр. */
@@ -21,7 +18,10 @@ public final class Calculator {
         return a * b;
     }
 
-    /** Бүхэл хуваалтын үр дүн. */
+    /**
+     * Бүхэл хуваалтын үр дүнг тэг рүү тасалж буцаана.
+     * @throws IllegalArgumentException хуваагч тэг үед
+     */
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
