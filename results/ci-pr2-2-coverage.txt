@@ -1,0 +1,281 @@
+build	Set up job	﻿2026-12-20T10:16:06.9715120Z Current runner version: '2.338.2'
+build	Set up job	2026-12-20T10:16:06.9741877Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-20T10:16:06.9743090Z Hosted Compute Agent
+build	Set up job	2026-12-20T10:16:06.9743695Z Version: 20261207.648
+build	Set up job	2026-12-20T10:16:06.9744321Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+build	Set up job	2026-12-20T10:16:06.9745184Z Build Date: 2026-12-07T12:11:09Z
+build	Set up job	2026-12-20T10:16:06.9745882Z Worker ID: {7d221ed2-c1ea-4f69-81ab-f8d4e2c1a0cb}
+build	Set up job	2026-12-20T10:16:06.9746727Z Region: centralus
+build	Set up job	2026-12-20T10:16:06.9747308Z Cloud: Azure
+build	Set up job	2026-12-20T10:16:06.9747836Z ##[endgroup]
+build	Set up job	2026-12-20T10:16:06.9749368Z ##[group]Operating System
+build	Set up job	2026-12-20T10:16:06.9750292Z Ubuntu
+build	Set up job	2026-12-20T10:16:06.9751044Z 26.04.1
+build	Set up job	2026-12-20T10:16:06.9751612Z LTS
+build	Set up job	2026-12-20T10:16:06.9752136Z ##[endgroup]
+build	Set up job	2026-12-20T10:16:06.9752787Z ##[group]Runner Image
+build	Set up job	2026-12-20T10:16:06.9753507Z Image: ubuntu-26.04
+build	Set up job	2026-12-20T10:16:06.9754178Z Version: 20261214.36.1
+build	Set up job	2026-12-20T10:16:06.9755271Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-12-20T10:16:06.9757061Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+build	Set up job	2026-12-20T10:16:06.9758038Z ##[endgroup]
+build	Set up job	2026-12-20T10:16:06.9759191Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-20T10:16:06.9761760Z Contents: read
+build	Set up job	2026-12-20T10:16:06.9762546Z Metadata: read
+build	Set up job	2026-12-20T10:16:06.9763131Z ##[endgroup]
+build	Set up job	2026-12-20T10:16:06.9765717Z Secret source: Actions
+build	Set up job	2026-12-20T10:16:06.9766749Z Cache mode: write
+build	Set up job	2026-12-20T10:16:06.9767865Z Prepare workflow directory
+build	Set up job	2026-12-20T10:16:07.0123603Z Prepare all required actions
+build	Set up job	2026-12-20T10:16:07.0229774Z Getting action download info
+build	Set up job	2026-12-20T10:16:07.3468132Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+build	Set up job	2026-12-20T10:16:07.4679058Z Download action repository 'actions/setup-java@v6' (SHA:d1374f8ac74474200d16ef8ecee22c7ae7a51880)
+build	Set up job	2026-12-20T10:16:08.0692157Z Complete job name: build
+build	Run actions/checkout@v7	﻿2026-12-20T10:16:08.1630372Z ##[group]Run actions/checkout@v7
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1631491Z with:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1632015Z   repository: Tontoosh/phchanarlab15
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1636009Z   token: ***
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1636500Z   ssh-strict: true
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1636992Z   ssh-user: git
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1637490Z   persist-credentials: true
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1638033Z   clean: true
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1638533Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1639107Z   fetch-depth: 1
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1639588Z   fetch-tags: false
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1640285Z   show-progress: true
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1640816Z   lfs: false
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1641275Z   submodules: false
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1641769Z   set-safe-directory: true
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1642323Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@v7	2026-12-20T10:16:08.1643253Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2747860Z Syncing repository: Tontoosh/phchanarlab15
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2751229Z ##[group]Getting Git version info
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2752675Z Working directory is '/home/runner/work/phchanarlab15/phchanarlab15'
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2754878Z [command]/usr/bin/git version
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2757089Z git version 2.56.1
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2780753Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2794104Z Temporarily overriding HOME='/home/runner/work/_temp/ed5428f9-8030-4edc-aa1b-98c99bb0f2a0' before making global git config changes
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2796890Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2799293Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/phchanarlab15/phchanarlab15
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2872035Z Deleting the contents of '/home/runner/work/phchanarlab15/phchanarlab15'
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2874873Z ##[group]Determining repository object format
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2876781Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2878659Z ##[group]Initializing the repository
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2880633Z [command]/usr/bin/git init /home/runner/work/phchanarlab15/phchanarlab15
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2994521Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2996629Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2998312Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2999183Z hint: call:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.2999636Z hint:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3000914Z hint: 	git config --global init.defaultBranch <name>
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3002145Z hint:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3003229Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3005025Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3006605Z hint:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3007525Z hint: 	git branch -m <name>
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3008585Z hint:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3010211Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3012485Z Initialized empty Git repository in /home/runner/work/phchanarlab15/phchanarlab15/.git/
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3019667Z [command]/usr/bin/git remote add origin https://github.com/Tontoosh/phchanarlab15
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3078156Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3079096Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3082958Z [command]/usr/bin/git config --local gc.auto 0
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3129786Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3132196Z ##[group]Setting up auth
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3133562Z Removing SSH command configuration
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3135672Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3181486Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3671290Z Removing HTTP extra header
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3677502Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@v7	2026-12-20T10:16:08.3717712Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4012787Z Removing includeIf entries pointing to credentials config files
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4017751Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4054494Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4336933Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4376889Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git.path /home/runner/work/_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4409375Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4442947Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4477040Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4511014Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4511864Z ##[group]Fetching the repository
+build	Run actions/checkout@v7	2026-12-20T10:16:08.4517768Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5d35a5dcc08a7b2ff721a18696cf2a45aabb853a:refs/remotes/pull/6/merge
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7449406Z From https://github.com/Tontoosh/phchanarlab15
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7451422Z  * [new ref]         5d35a5dcc08a7b2ff721a18696cf2a45aabb853a -> pull/6/merge
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7456104Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7458195Z ##[group]Determining the checkout info
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7459332Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7464161Z [command]/usr/bin/git sparse-checkout disable
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7521746Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7553608Z ##[group]Checking out the ref
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7558232Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/6/merge
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7631276Z Note: switching to 'refs/remotes/pull/6/merge'.
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7632048Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7632929Z You are in 'detached HEAD' state. You can look around, make experimental
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7635186Z changes and commit them, and you can discard any commits you make in this
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7637328Z state without impacting any branches by switching back to a branch.
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7638607Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7639241Z If you want to create a new branch to retain commits you create, you may
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7640902Z do so (now or later) by using -c with the switch command. Example:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7642075Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7642369Z   git switch -c <new-branch-name>
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7642921Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7643229Z Or undo this operation with:
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7643775Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7644075Z   git switch -
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7644535Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7645242Z Turn off this advice by setting config variable advice.detachedHead to false
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7646456Z 
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7647574Z HEAD is now at 5d35a5d Merge a77c3b360236205355791a27bb4cb580a1cefef8 into 3bd2a3b1f7ae1b33d6c2b590b644f81825b081df
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7651050Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7692096Z [command]/usr/bin/git log -1 --format=%H
+build	Run actions/checkout@v7	2026-12-20T10:16:08.7719652Z 5d35a5dcc08a7b2ff721a18696cf2a45aabb853a
+build	Run actions/setup-java@v6	﻿2026-12-20T10:16:08.8219823Z ##[group]Run actions/setup-java@v6
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8220713Z with:
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8221229Z   distribution: temurin
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8221795Z   java-version: 17
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8222315Z   cache: maven
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8222823Z   java-package: jdk
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8223355Z   check-latest: false
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8223900Z   force-download: false
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8224455Z   set-default: true
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8224971Z   server-id: github
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8225545Z   mvn-repositories-include-central: true
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8226319Z   mvn-repositories-prioritize-central: true
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8227060Z   overwrite-settings: true
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8227663Z   cache-read-only: false
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8228230Z   job-status: success
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8232972Z   token: ***
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8233502Z   show-download-progress: false
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8234146Z   problem-matcher: false
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8234705Z ##[endgroup]
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.8984205Z ##[group]Installed distributions
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9633639Z Resolved Java 17.0.21+2 from tool-cache
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9643488Z Setting Java 17.0.21+2 as the default
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9644253Z 
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9644504Z Java configuration:
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9645083Z   Distribution: temurin
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9645635Z   Version: 17.0.21+2
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9646388Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9647069Z 
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9691357Z ##[endgroup]
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9754448Z Creating settings.xml with server-id: github
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9757753Z Creating toolchains.xml for JDK version 17 from temurin
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9772820Z Writing to /home/runner/.m2/settings.xml
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9777702Z Writing to /home/runner/.m2/toolchains.xml
+build	Run actions/setup-java@v6	2026-12-20T10:16:08.9786877Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+build	Run actions/setup-java@v6	2026-12-20T10:16:09.2031776Z Cache hit for: setup-java-Linux-x64-maven-f01a6c69c537dcd14658e7e1cbe9ec98dd815ded7a735645656f64eb91da616c
+build	Run actions/setup-java@v6	2026-12-20T10:16:10.0043570Z Received 39710034 of 39710034 (100.0%), 57.5 MBs/sec
+build	Run actions/setup-java@v6	2026-12-20T10:16:10.0046604Z Cache Size: ~38 MB (39710034 B)
+build	Run actions/setup-java@v6	2026-12-20T10:16:10.0076360Z [command]/usr/bin/tar -xf /home/runner/work/_temp/e656e9c3-0eec-48b9-b38b-91abd4c6167c/cache.tzst -P -C /home/runner/work/phchanarlab15/phchanarlab15 --use-compress-program unzstd
+build	Run actions/setup-java@v6	2026-12-20T10:16:10.1367494Z Cache restored successfully
+build	Run actions/setup-java@v6	2026-12-20T10:16:10.1388799Z Cache restored from key: setup-java-Linux-x64-maven-f01a6c69c537dcd14658e7e1cbe9ec98dd815ded7a735645656f64eb91da616c
+build	Build, style check, test, coverage	﻿2026-12-20T10:16:10.1675799Z ##[group]Run mvn -B verify
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1677258Z ^[[36;1mmvn -B verify^[[0m
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1726170Z shell: /usr/bin/bash -e {0}
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1727441Z env:
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1728900Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1731615Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1733580Z   MAVEN_ARGS: -ntp
+build	Build, style check, test, coverage	2026-12-20T10:16:10.1734639Z ##[endgroup]
+build	Build, style check, test, coverage	2026-12-20T10:16:16.5745193Z [INFO] Scanning for projects...
+build	Build, style check, test, coverage	2026-12-20T10:16:16.6369639Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:16.6371085Z [INFO] ------------------< mn.edu.must.sqat:lab15-review-ci >------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:16.6372267Z [INFO] Building lab15-review-ci 1.0
+build	Build, style check, test, coverage	2026-12-20T10:16:16.6379797Z [INFO]   from pom.xml
+build	Build, style check, test, coverage	2026-12-20T10:16:16.6381007Z [INFO] --------------------------------[ jar ]---------------------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:16.8352696Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:16.8376032Z [INFO] --- checkstyle:3.3.1:check (checkstyle-check) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:18.6867311Z [INFO] Starting audit...
+build	Build, style check, test, coverage	2026-12-20T10:16:18.6868145Z Audit done.
+build	Build, style check, test, coverage	2026-12-20T10:16:18.6960946Z [INFO] You have 0 Checkstyle violations.
+build	Build, style check, test, coverage	2026-12-20T10:16:18.6961937Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:18.6965487Z [INFO] --- jacoco:0.8.12:prepare-agent (default) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:18.7891664Z [INFO] argLine set to -javaagent:/home/runner/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/runner/work/phchanarlab15/phchanarlab15/target/jacoco.exec
+build	Build, style check, test, coverage	2026-12-20T10:16:18.7917678Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:18.7931010Z [INFO] --- resources:3.4.0:resources (default-resources) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:18.9025594Z [INFO] skip non existing resourceDirectory /home/runner/work/phchanarlab15/phchanarlab15/src/main/resources
+build	Build, style check, test, coverage	2026-12-20T10:16:18.9070691Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:18.9090845Z [INFO] --- compiler:3.15.0:compile (default-compile) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:19.0989738Z [INFO] Recompiling the module because of changed source code.
+build	Build, style check, test, coverage	2026-12-20T10:16:19.1057494Z [INFO] Compiling 1 source file with javac [debug release 17] to target/classes
+build	Build, style check, test, coverage	2026-12-20T10:16:20.0857901Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:20.0858711Z [INFO] --- resources:3.4.0:testResources (default-testResources) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:20.0911590Z [INFO] skip non existing resourceDirectory /home/runner/work/phchanarlab15/phchanarlab15/src/test/resources
+build	Build, style check, test, coverage	2026-12-20T10:16:20.0913077Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:20.0914170Z [INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:20.1031059Z [INFO] Recompiling the module because of changed dependency.
+build	Build, style check, test, coverage	2026-12-20T10:16:20.1032681Z [INFO] Compiling 1 source file with javac [debug release 17] to target/test-classes
+build	Build, style check, test, coverage	2026-12-20T10:16:20.3426030Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:20.3441461Z [INFO] --- surefire:3.2.5:test (default-test) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:20.5575197Z [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+build	Build, style check, test, coverage	2026-12-20T10:16:20.6482513Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:20.6507566Z [INFO] -------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:20.6540390Z [INFO]  T E S T S
+build	Build, style check, test, coverage	2026-12-20T10:16:20.6570589Z [INFO] -------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:22.1390990Z [INFO] Running mn.edu.must.sqat.CalculatorTest
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5034147Z [INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.341 s -- in mn.edu.must.sqat.CalculatorTest
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5598187Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5598557Z [INFO] Results:
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5598925Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5599615Z [INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5600513Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5632996Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.5633608Z [INFO] --- jar:3.5.0:jar (default-jar) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:22.7811055Z [INFO] Building jar: /home/runner/work/phchanarlab15/phchanarlab15/target/lab15-review-ci-1.0.jar
+build	Build, style check, test, coverage	2026-12-20T10:16:22.8328055Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.8328924Z [INFO] --- jacoco:0.8.12:report (report) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:22.8397716Z [INFO] Loading execution data file /home/runner/work/phchanarlab15/phchanarlab15/target/jacoco.exec
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9088755Z [INFO] Analyzed bundle 'lab15-review-ci' with 1 classes
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9601253Z [INFO] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9613012Z [INFO] --- jacoco:0.8.12:check (coverage-check) @ lab15-review-ci ---
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9640985Z [INFO] Loading execution data file /home/runner/work/phchanarlab15/phchanarlab15/target/jacoco.exec
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9680302Z [INFO] Analyzed bundle 'lab15-review-ci' with 1 classes
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9681533Z [WARNING] Rule violated for bundle lab15-review-ci: lines covered ratio is 0.70, but expected minimum is 0.80
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9710407Z [INFO] ------------------------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9720803Z [INFO] BUILD FAILURE
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9737150Z [INFO] ------------------------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9737874Z [INFO] Total time:  6.464 s
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9738325Z [INFO] Finished at: 2026-12-20T10:16:22Z
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9738956Z [INFO] ------------------------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9740684Z [ERROR] Failed to execute goal org.jacoco:jacoco-maven-plugin:0.8.12:check (coverage-check) on project lab15-review-ci: Coverage checks have not been met. See log for details. -> [Help 1]
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9742093Z [ERROR] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9742678Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9743602Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9744271Z [ERROR] 
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9745023Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+build	Build, style check, test, coverage	2026-12-20T10:16:22.9745975Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+build	Build, style check, test, coverage	2026-12-20T10:16:23.0031017Z ##[error]Process completed with exit code 1.
+build	Post Run actions/setup-java@v6	﻿2026-12-20T10:16:23.0257910Z Post job cleanup.
+build	Post Run actions/checkout@v7	﻿2026-12-20T10:16:23.1196821Z Post job cleanup.
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2146620Z [command]/usr/bin/git version
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2198733Z git version 2.56.1
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2238926Z Temporarily overriding HOME='/home/runner/work/_temp/afb1c0d1-885c-4a8b-9874-5f62ab1e2c22' before making global git config changes
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2240853Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2244603Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/phchanarlab15/phchanarlab15
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2284560Z Removing SSH command configuration
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2302775Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2332217Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2699426Z Removing HTTP extra header
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2705166Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.2749582Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3081327Z Removing includeIf entries pointing to credentials config files
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3089029Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3131168Z includeif.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3132442Z includeif.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3133766Z includeif.gitdir:/github/workspace/.git.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3134800Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3142702Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3169397Z /home/runner/work/_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3181398Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-f5516c05\-3bd1\-4f98\-9f9b\-411adef1637b\.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3221799Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3248208Z /home/runner/work/_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3259345Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/phchanarlab15/phchanarlab15/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-f5516c05\-3bd1\-4f98\-9f9b\-411adef1637b\.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3296196Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3320314Z /github/runner_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3329159Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-f5516c05\-3bd1\-4f98\-9f9b\-411adef1637b\.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3367710Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3392942Z /github/runner_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3400985Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-f5516c05\-3bd1\-4f98\-9f9b\-411adef1637b\.config
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3439153Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Post Run actions/checkout@v7	2026-12-20T10:16:23.3721793Z Removing credentials config '/home/runner/work/_temp/git-credentials-f5516c05-3bd1-4f98-9f9b-411adef1637b.config'
+build	Complete job	﻿2026-12-20T10:16:23.3902337Z Cleaning up orphan processes
